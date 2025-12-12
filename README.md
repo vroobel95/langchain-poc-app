@@ -12,31 +12,31 @@ answer using a clean UI.
 Perfect as a small, portfolio-friendly project demonstrating practical
 LLM integration.
 
-------------------------------------------------------------------------
+---
 
 ## 🔧 Tech Stack
 
--   **Python 3.10+**
--   **LangChain**
--   **Anthropic API**
--   **scikit-learn** (TF-IDF retriever)
--   **Streamlit**
--   **python-dotenv**
+- **Python 3.10+**
+- **LangChain**
+- **Anthropic API**
+- **scikit-learn** (TF-IDF retriever)
+- **Streamlit**
+- **python-dotenv**
 
-------------------------------------------------------------------------
+---
 
 ## 🚀 Getting Started
 
 ### 1. Clone the repository
 
-``` bash
+```bash
 git clone <REPO_URL>
 cd <FOLDER>
 ```
 
 ### 2. Create and activate a virtual environment
 
-``` bash
+```bash
 python -m venv .venv
 source .venv/bin/activate      # Linux/Mac
 .venv\Scripts\activate       # Windows
@@ -44,7 +44,7 @@ source .venv/bin/activate      # Linux/Mac
 
 ### 3. Install dependencies
 
-``` bash
+```bash
 pip install -r requirements.txt
 ```
 
@@ -56,11 +56,11 @@ Create a `.env` file:
 
 ### 5. Run the app
 
-``` bash
+```bash
 streamlit run app.py
 ```
 
-------------------------------------------------------------------------
+---
 
 ## 📁 Project Structure
 
@@ -77,7 +77,7 @@ streamlit run app.py
     ├── requirements.txt
     └── README.md
 
-------------------------------------------------------------------------
+---
 
 ## 🧠 How It Works
 
@@ -88,10 +88,10 @@ streamlit run app.py
 4.  **LangChain + Anthropic** receives the context and generates the
     answer.
 5.  **Streamlit UI** presents:
-    -   the retrieved text chunks,
-    -   the generated answer.
+    - the retrieved text chunks,
+    - the generated answer.
 
-------------------------------------------------------------------------
+---
 
 ## 📝 Prompt Template Example
 
@@ -104,80 +104,80 @@ streamlit run app.py
     QUESTION:
     {question}
 
-------------------------------------------------------------------------
+---
 
 ## ✔️ Development Checklist
 
 ### Setup
 
--   [ ] Create the GitHub repository
--   [ ] Add `.gitignore`
--   [ ] Initialize Python environment
--   [ ] Add `requirements.txt`
+- [x] Create the GitHub repository
+- [x] Add `.gitignore`
+- [x] Initialize Python environment
+- [x] Add `requirements.txt`
 
 ### Configuration
 
--   [ ] Add `.env` with `ANTHROPIC_API_KEY`
--   [ ] Ensure `.env` is ignored
+- [x] Add `.env` with `ANTHROPIC_API_KEY`
+- [x] Ensure `.env` is ignored
 
 ### Backend Modules
 
 #### Loader
 
--   [ ] Implement `load_documents()`
--   [ ] Add sample docs
+- [x] Implement `load_documents()`
+- [x] Add sample docs
 
 #### Splitter
 
--   [ ] Implement chunking logic (\~300--500 chars)
+- [ ] Implement chunking logic (\~300--500 chars)
 
 #### Retriever (TF-IDF)
 
--   [ ] Build TF-IDF matrix
--   [ ] Implement cosine similarity
--   [ ] Add `retrieve(question, top_k=3)`
--   [ ] Add tests
+- [ ] Build TF-IDF matrix
+- [ ] Implement cosine similarity
+- [ ] Add `retrieve(question, top_k=3)`
+- [ ] Add tests
 
 #### LLM Chain
 
--   [ ] Configure Anthropic with LangChain
--   [ ] Add prompt template
--   [ ] Implement `answer_question()`
+- [ ] Configure Anthropic with LangChain
+- [ ] Add prompt template
+- [ ] Implement `answer_question()`
 
 ### UI (Streamlit)
 
--   [ ] Create `app.py`
--   [ ] Add input field for questions
--   [ ] Load/upload documents
--   [ ] Display retrieved chunks
--   [ ] Display final answer
+- [ ] Create `app.py`
+- [ ] Add input field for questions
+- [ ] Load/upload documents
+- [ ] Display retrieved chunks
+- [ ] Display final answer
 
 ### Tests & CI
 
--   [ ] Add minimal tests
--   [ ] (Optional) GitHub Actions for CI
+- [ ] Add minimal tests
+- [ ] (Optional) GitHub Actions for CI
 
 ### Documentation
 
--   [ ] Finalize README
--   [ ] Add architecture diagram
--   [ ] Add screenshots or a short demo video
+- [ ] Finalize README
+- [ ] Add architecture diagram
+- [ ] Add screenshots or a short demo video
 
 ### Deployment (Optional)
 
--   [ ] Deploy on Streamlit Cloud / Railway / Render
--   [ ] Add demo link
+- [ ] Deploy on Streamlit Cloud / Railway / Render
+- [ ] Add demo link
 
-------------------------------------------------------------------------
+---
 
 ## 💡 Future Enhancements
 
--   Move from TF-IDF to vector search (Chroma, LanceDB)
--   Add chat history
--   Add highlighting for source passages
--   Add caching for repeated queries
+- Move from TF-IDF to vector search (Chroma, LanceDB)
+- Add chat history
+- Add highlighting for source passages
+- Add caching for repeated queries
 
-------------------------------------------------------------------------
+---
 
 ## 📜 License
 
