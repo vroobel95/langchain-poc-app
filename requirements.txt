@@ -1,0 +1,6 @@
+langchain
+anthropic
+streamlit
+scikit-learn
+numpy
+python-dotenv

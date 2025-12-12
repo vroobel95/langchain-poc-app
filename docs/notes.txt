@@ -1,0 +1,2 @@
+These are some plain text notes.
+They explain that the TF-IDF retriever is simple but useful.
